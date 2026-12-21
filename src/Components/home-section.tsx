@@ -54,6 +54,9 @@ export function HomeSection() {
                             Get Started
                             </Link>
                         </motion.button>
+                        <Link href="/demo" className="rounded-lg px-4 py-3 text-lg font-semibold text-primary underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2">
+                            Try the demo
+                        </Link>
                     </motion.div>
                 </motion.div>
 
