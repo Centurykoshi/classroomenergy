@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore a read-only Classroom Energy demo with fictional rooms.">
+  <title>Classroom Energy Dashboard | Read-only Demo</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./demo.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <p class="label">Read-only demo</p>
+    <h1>Classroom Energy Dashboard</h1>
+    <p>Explore two fictional classrooms. This demo cannot connect to or control lights, sensors, or other devices.</p>
+  </header>
+
+  <section aria-labelledby="summary-title">
+    <h2 id="summary-title">Summary</h2>
+    <dl class="grid stats">
+      <div><dt>Classrooms</dt><dd>2</dd></div>
+      <div><dt>Lights on</dt><dd>1</dd></div>
+      <div><dt>Lights off</dt><dd>1</dd></div>
+      <div><dt>Manual locks</dt><dd>1</dd></div>
+    </dl>
+  </section>
+
+  <section aria-labelledby="rooms-title">
+    <h2 id="rooms-title">Sample classrooms</h2>
+    <div id="filters" class="filters" role="group" aria-label="Filter sample classrooms" hidden>
+      <button type="button" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-filter="on" aria-pressed="false">Lights on</button>
+      <button type="button" data-filter="off" aria-pressed="false">Lights off</button>
+      <button type="button" data-filter="locked" aria-pressed="false">Locked</button>
+    </div>
+    <p id="room-counter" role="status">Showing 2 of 2 sample classrooms</p>
+    <div class="grid rooms">
+      <article data-room data-light="on">
+        <h3>Art Studio</h3>
+        <p>An example room with its light on.</p>
+        <p class="status">Light on</p>
+      </article>
+      <article data-room data-light="off" data-locked>
+        <h3>Reading Room</h3>
+        <p>An example room with a manual-off lock.</p>
+        <p class="status">Light off · Locked</p>
+      </article>
+    </div>
+  </section>
+</main>
+</body>
+</html>

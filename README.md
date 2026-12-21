@@ -25,6 +25,20 @@ npm run dev
 
 Open [localhost:3000](http://localhost:3000). For the signed-in dashboard, configure a **separate development PostgreSQL database**, then run `npx prisma migrate deploy`. Use a local `.env` with `DATABASE_URL`, `BETTER_AUTH_URL=http://localhost:3000` and a locally generated `BETTER_AUTH_SECRET`. Do not commit credentials or point local tests at an existing installation.
 
+## Publish the public demo only
+
+On Vercel, select the **`demo-site`** Root Directory. Turn off **Include files outside the Root Directory in the Build Step**. The checked-in [Vercel config](demo-site/vercel.json) selects the Other preset, skips install and build, and serves only `demo-site/public`. Do not set any database, authentication, or device environment variables.
+
+Do **not** deploy the repository root as this public demo. The root contains the real dashboard and integration routes; none of them belong in this static project.
+
+You can verify the public artifact locally without Node.js:
+
+```sh
+python -m http.server 8080 --bind 127.0.0.1 --directory demo-site/public
+```
+
+Open [http://127.0.0.1:8080](http://127.0.0.1:8080). Its example rooms and filters are independent of the Next.js app. The private dashboard and API paths are not part of the hosted artifact.
+
 ## Hardware guides
 
 - [ESP8266 setup](ESP8266_SETUP_GUIDE.md) for the device and dashboard connection.
