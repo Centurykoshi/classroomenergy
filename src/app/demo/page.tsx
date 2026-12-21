@@ -40,7 +40,7 @@ export default function DemoPage() {
         <div className="grid gap-3 sm:grid-cols-2">
           {rooms.map((room) => (
             <Card key={room.id}>
-              <CardHeader><CardTitle>{room.name}</CardTitle></CardHeader>
+              <CardHeader><CardTitle><h2>{room.name}</h2></CardTitle></CardHeader>
               <CardContent className="space-y-2">
                 <p className="text-sm text-muted-foreground">{room.description}</p>
                 <p className="font-semibold">Light {room.lightOn ? "ON" : "OFF"}{room.locked ? " · Locked" : ""}</p>

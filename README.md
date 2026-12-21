@@ -6,9 +6,13 @@ A dashboard and ESP8266 sketch for tracking classroom lights. The dashboard grou
 
 Start the local web app and open [the read-only demo](http://localhost:3000/demo). It does not require a sign-in, database, ESP8266, or sensor. Both rooms are fictional and the controls only filter the local examples.
 
+![Local read-only demo with markers for the summary, Locked filter, and an example classroom card.](docs/images/dashboard-demo.jpg)
+
 1. **Read the summary.** See how many example rooms have lights on or off, and whether any manual locks are active.
 2. **Filter the rooms.** Select **Locked** to see only the example with an active manual-off lock. **All** restores both rooms.
 3. **Read a room’s state.** The Reading Room example is off and locked. The demo intentionally omits device commands and real activity history.
+
+This is a local Chromium screenshot of the demo, not an image of a live classroom or device.
 
 ## Run locally
 
