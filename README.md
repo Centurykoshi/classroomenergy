@@ -1,5 +1,7 @@
 # Classroom Energy Saver
 
+**[Open the read-only Classroom Energy demo](https://classroom-energy-demo.vercel.app/)**
+
 A dashboard and ESP8266 sketch for tracking classroom lights. The dashboard groups rooms by light status, shows recent activity, and lets an operator apply a manual override on a configured installation.
 
 ## Try it without hardware
